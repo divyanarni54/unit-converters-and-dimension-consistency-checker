@@ -1,0 +1,27 @@
+500000.0 INR → 6024.096385542169 USD
+Check: M/SEC → Unknown unit: M
+Check: m/sec → Unknown unit: sec
+Check: m/cm → VALID (length)
+4.0 L → -1.0 ml
+14.0 INR → 0.1686746987951807 USD
+12.0 l → -1.0 m
+10.0 4 → -1.0 2
+100.0 USD → 8300.0 INR
+Check: m → VALID (length)
+Check: m/sec → Unknown unit: sec
+Check: m/sec → Unknown unit: sec
+Check: m/sec → Unknown unit: sec
+100.0 cm → 1.0 m
+10000.0 mL → 10.0 L
+Check: m/sec → Unknown unit: sec
+1000.0 mL → -1.0 L
+1.0E7 ML → -1.0 L
+100000.0 mL → -1.0 L
+1230.0 USD → 102090.0 INR
+Currency: 10000.0 JPY → 61.33333333333334 EUR
+Currency: 1000.0 USD → 83000.0 INR
+Currency: 100.0 USD → 92.0 EUR
+Currency: 1000.0 USD → 83000.0 INR
+10000.0 USD → 1500000.0 JPY
+100.0 USD → 15000.0 JPY
+10000.0 dL → 1000.0 L
